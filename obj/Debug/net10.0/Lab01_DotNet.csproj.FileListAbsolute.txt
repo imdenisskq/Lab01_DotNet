@@ -1,0 +1,5 @@
+C:\Users\abc\Documents\ISRPO_Бригадиренко\Lab01_DotNet\obj\Debug\net10.0\Lab01_DotNet.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abc\Documents\ISRPO_Бригадиренко\Lab01_DotNet\obj\Debug\net10.0\Lab01_DotNet.AssemblyInfoInputs.cache
+C:\Users\abc\Documents\ISRPO_Бригадиренко\Lab01_DotNet\obj\Debug\net10.0\Lab01_DotNet.AssemblyInfo.cs
+C:\Users\abc\Documents\ISRPO_Бригадиренко\Lab01_DotNet\obj\Debug\net10.0\Lab01_DotNet.csproj.CoreCompileInputs.cache
+C:\Users\abc\Documents\ISRPO_Бригадиренко\Lab01_DotNet\obj\Debug\net10.0\Lab01_DotNet.sourcelink.json
